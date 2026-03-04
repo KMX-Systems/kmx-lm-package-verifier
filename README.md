@@ -1,6 +1,6 @@
 # KMX - Linux Mint Package Verifier
 
-`KMX - Linux Mint Package Verifier` (`mint_verifier`) is a C++23 command-line tool that:
+`Linux Mint Package Verifier` (`mint_verifier`) is a C++23 command-line tool that:
 
 - Resolves the Ubuntu base codename for a Linux Mint codename dynamically at runtime.
 - Discovers Linux Mint and Ubuntu mirrors.
