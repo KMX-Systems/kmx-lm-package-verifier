@@ -1,4 +1,4 @@
-//  Copyright (c) 2025 - present KMX Systems. All rights reserved.
+//  Copyright (c) 2026 - present KMX Systems. All rights reserved.
 /// @file include/kmx/lm/package_verifier/package_downloader.hpp
 /// @copyright KMX Systems
 
